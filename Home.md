@@ -11,4 +11,4 @@
 
 
 # 🗣️협업
-- Git Branch 전략
+- [Github 컨벤션](https://github.com/woowacourse-teams/2023-emmsale/wiki/Github-%EC%BB%A8%EB%B2%A4%EC%85%98)
