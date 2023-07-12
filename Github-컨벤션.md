@@ -1,0 +1,56 @@
+### 브랜치 전략 : Github Flow
+
+![image](https://github.com/woowacourse-teams/2023-emmsale/assets/81465068/8801603e-c803-4c43-80d1-6363dae942b5)
+
+- 소규모 서비스를 개발하기에 Git Flow는 브랜치가 너무 복잡하다.
+- 우선, 개발 기간이 촉박하기 때문에 Github Flow를 사용하다가 Level 4 유지보수 기간에 다른 브랜치 전략의 필요성을 느낀다면 그 때 사용할 예정이다.
+
+
+
+### 브랜치 네이밍 규칙
+
+- 브랜치명은 한국어로 작성한다.
+- 대문자로 시작한다. ex) feature (x), Feature(o)
+- ex) `Feature/#23-로그인_화면_구현`
+
+### 머지 PR 메시지 형식
+
+```
+Merge: [PR 제목(한글로)]
+```
+
+- 머지된 브랜치는 스프린트 주기마다 일괄적으로 삭제
+
+### 템플릿
+
+[PR 템플릿](https://www.notion.so/PR-691792ebe1c24c0cba935ec1fe6a818d?pvs=21)
+
+[이슈 템플릿](https://www.notion.so/5fc2d94d92ae4827b63edc5641278444?pvs=21)
+
+## 커밋 컨벤션
+
+### 커밋 메시지 양식
+
+```
+커밋 유형: 커밋 제목
+
+- 세부 변경 내용1
+- 세부 변경 내용2
+
+#이슈 번호
+```
+
+### 커밋 메시지 타입(feat, docs, refactor, fix, style, chore, build, …)
+
+| feat | 새로운 기능을 추가하거나, 기존 기능을 요구사항 변경으로 인해 변경한 경우 |
+| --- | --- |
+| refactor | 기능에 대한 변경 없이 코드 리팩토링
+(파일명/클래스명/메서드명/변수명 변경 등) |
+| fix | 프로덕션 코드 버그 수정 |
+| test | 테스트 코드 작성 및 수정 및 리팩토링 |
+| docs | 문서 수정
+(README, RESTDocs의 ASCII 파일 등) |
+| design | UI 스타일 관련(for 안드로이드) |
+| chore | 설정 파일 관련 변경 사항(의존성 추가 등) |
+| comment | 필요한 주석 추가 및 변경 |
+| style | 코드 포맷팅, 코드 정렬 순서 변경, import 옵티마이징 |
