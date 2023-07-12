@@ -1,6 +1,6 @@
 ### 브랜치 전략 : Github Flow
 
-![image](https://github.com/woowacourse-teams/2023-emmsale/assets/81465068/8801603e-c803-4c43-80d1-6363dae942b5)
+![image](https://github.com/woowacourse-teams/2023-emmsale/assets/81465068/650fc7be-4626-4816-b4ef-2170081ac0ec)
 
 - 소규모 서비스를 개발하기에 Git Flow는 브랜치가 너무 복잡하다.
 - 우선, 개발 기간이 촉박하기 때문에 Github Flow를 사용하다가 Level 4 유지보수 기간에 다른 브랜치 전략의 필요성을 느낀다면 그 때 사용할 예정이다.
@@ -23,9 +23,7 @@ Merge: [PR 제목(한글로)]
 
 ### 템플릿
 
-[PR 템플릿](https://www.notion.so/PR-691792ebe1c24c0cba935ec1fe6a818d?pvs=21)
-
-[이슈 템플릿](https://www.notion.so/5fc2d94d92ae4827b63edc5641278444?pvs=21)
+[PR 템플릿과 이슈 템플릿](https://github.com/woowacourse-teams/2023-emmsale/wiki/PR-%ED%85%9C%ED%94%8C%EB%A6%BF%EA%B3%BC-%EC%9D%B4%EC%8A%88-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## 커밋 컨벤션
 
