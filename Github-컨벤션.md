@@ -57,8 +57,7 @@ Merge: [PR 제목(한글로)]
 (파일명/클래스명/메서드명/변수명 변경 등) |
 | fix | 프로덕션 코드 버그 수정 |
 | test | 테스트 코드 작성 및 수정 및 리팩토링 |
-| docs | 문서 수정
-(README, RESTDocs의 ASCII 파일 등) |
+| docs | 문서 수정<br/> (README, RESTDocs의 ASCII 파일 등) |
 | design | UI 스타일 관련(for 안드로이드) |
 | chore | 설정 파일 관련 변경 사항(의존성 추가 등) |
 | comment | 필요한 주석 추가 및 변경 |
