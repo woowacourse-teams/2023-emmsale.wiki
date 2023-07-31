@@ -8,6 +8,7 @@
 # 📜개발 문서
 
 # ⚙️기술 문서
+- [Firebase 연동](https://c-king.tistory.com/entry/Spring-Boot-Firebase-%EB%A5%BC-%ED%86%B5%ED%95%B4%EC%84%9C-%EC%95%8C%EB%A6%BC-%EA%B8%B0%EB%8A%A5-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
 
 
 # 🗣️협업
