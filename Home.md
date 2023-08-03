@@ -1,6 +1,6 @@
 # ✨프로젝트 소개
 
-- [사용자 스토리]()
+- [사용자 스토리](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC)
 - 팀 빌딩
     - [나 사용 설명서](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EB%82%98-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
     - [그라운드 룰](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
