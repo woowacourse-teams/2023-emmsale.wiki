@@ -10,6 +10,7 @@
 
 ## Backend
 - [Firebase 연동](https://c-king.tistory.com/entry/Spring-Boot-Firebase-%EB%A5%BC-%ED%86%B5%ED%95%B4%EC%84%9C-%EC%95%8C%EB%A6%BC-%EA%B8%B0%EB%8A%A5-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
+- [jar 파일을 도커로 배포하는 Github Actions 스크립트 작성하기](https://github.com/woowacourse-teams/2023-emmsale/wiki/jar-%ED%8C%8C%EC%9D%BC%EC%9D%84-%EB%8F%84%EC%BB%A4%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EB%8A%94-Github-Actions-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
 
 # 🗣️협업
