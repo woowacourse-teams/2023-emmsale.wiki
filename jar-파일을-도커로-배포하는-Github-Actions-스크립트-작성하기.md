@@ -260,7 +260,7 @@ on:
         💡 유저 그룹에 docker 권한이 있기 때문에 sudo 없이도 실행할 수 있다.
 
         
-- 워크플로우 실행 결과를 슬랙으로 전송
+- [워크플로우 실행 결과를 슬랙으로 전송](https://github.com/woowacourse-teams/2023-emmsale/wiki/Github-Actions-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%8B%A4%ED%96%89-%ED%9B%84-%EC%8A%AC%EB%9E%99-%EC%95%8C%EB%9E%8C-%EC%97%B0%EB%8F%99)
     
     ```yaml
           - name: 슬랙 메시지 보내기
