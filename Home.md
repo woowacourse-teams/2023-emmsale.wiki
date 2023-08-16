@@ -17,6 +17,9 @@
 - [파이어베이스 배포 화면 ](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B0%B0%ED%8F%AC-%ED%99%94%EB%A9%B4)
 - [파이어베이스 연동 증빙자료](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EB%8F%99-%EC%A6%9D%EB%B9%99%EC%9E%90%EB%A3%8C)
 - [모니터링 환경 구축](https://github.com/woowacourse-teams/2023-emmsale/wiki/FirebaseAnalyitcs,-Crashlytics-%EB%93%B1-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
+- [안드로이드 난독화](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%82%9C%EB%8F%85%ED%99%94)
+- [안드로이드 로그 설계](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%A1%9C%EA%B7%B8-%EC%84%A4%EA%B3%84)
+- [안드로이드 시멘틱 버저닝](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D)
 
 ### 인프라
 - [Github Actions 워크플로우 실행 후 슬랙 알람 연동](https://github.com/woowacourse-teams/2023-emmsale/wiki/Github-Actions-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%8B%A4%ED%96%89-%ED%9B%84-%EC%8A%AC%EB%9E%99-%EC%95%8C%EB%9E%8C-%EC%97%B0%EB%8F%99)
