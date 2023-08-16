@@ -11,7 +11,7 @@
 - [GitHub 소셜 로그인 적용하기](https://github.com/woowacourse-teams/2023-emmsale/wiki/GitHub-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [서브 모듈로 설정 정보들을 숨겨보즈아](https://c-king.tistory.com/entry/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-yml-%EC%88%A8%EA%B8%B0%EA%B8%B0feat-%ED%95%98%EB%82%98%EC%9D%98-yml%EC%97%90%EC%84%9C-%EC%97%AC%EB%9F%AC-profile-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
-## Backend
+## Android
 - [Firebase 연동해서 알람 구현하기]()
 - [GitHub 소셜 로그인 적용하기]()
 
