@@ -7,13 +7,13 @@
 # ⚙️기술 문서
 
 ## Backend
-- [Firebase 연동해서 알람 구현하기-협업-](https://c-king.tistory.com/entry/Spring-Boot-Firebase-%EB%A5%BC-%ED%86%B5%ED%95%B4%EC%84%9C-%EC%95%8C%EB%A6%BC-%EA%B8%B0%EB%8A%A5-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
-- [(협업)GitHub 소셜 로그인 적용하기-협업-](https://github.com/woowacourse-teams/2023-emmsale/wiki/GitHub-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [(협업)Firebase 연동해서 알람 구현하기](https://c-king.tistory.com/entry/Spring-Boot-Firebase-%EB%A5%BC-%ED%86%B5%ED%95%B4%EC%84%9C-%EC%95%8C%EB%A6%BC-%EA%B8%B0%EB%8A%A5-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
+- [(협업)GitHub 소셜 로그인 적용하기](https://github.com/woowacourse-teams/2023-emmsale/wiki/GitHub-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [서브 모듈로 설정 정보들을 숨겨보즈아](https://c-king.tistory.com/entry/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-yml-%EC%88%A8%EA%B8%B0%EA%B8%B0feat-%ED%95%98%EB%82%98%EC%9D%98-yml%EC%97%90%EC%84%9C-%EC%97%AC%EB%9F%AC-profile-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 ## Android
-- [Firebase 연동해서 알람 구현하기](https://www.notion.so/FCM-30ba5252017a410a85d1ce0eb2288ce6?pvs=4)
-- [GitHub 소셜 로그인 적용하기](https://www.notion.so/OAuth-1fcbded442ba4500b8f8b2fb693d8a66?pvs=4)
+- [(협업)Firebase 연동해서 알람 구현하기](https://www.notion.so/FCM-30ba5252017a410a85d1ce0eb2288ce6?pvs=4)
+- [(협업)GitHub 소셜 로그인 적용하기](https://www.notion.so/OAuth-1fcbded442ba4500b8f8b2fb693d8a66?pvs=4)
 - [파이어베이스 배포 화면 ](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B0%B0%ED%8F%AC-%ED%99%94%EB%A9%B4)
 - [파이어베이스 연동 증빙자료](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EB%8F%99-%EC%A6%9D%EB%B9%99%EC%9E%90%EB%A3%8C)
 - [모니터링 환경 구축](https://github.com/woowacourse-teams/2023-emmsale/wiki/FirebaseAnalyitcs,-Crashlytics-%EB%93%B1-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
