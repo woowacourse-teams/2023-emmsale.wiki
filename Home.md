@@ -16,6 +16,7 @@
 - [GitHub 소셜 로그인 적용하기](https://www.notion.so/OAuth-1fcbded442ba4500b8f8b2fb693d8a66?pvs=4)
 - [파이어베이스 배포 화면 ](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B0%B0%ED%8F%AC-%ED%99%94%EB%A9%B4)
 - [파이어베이스 연동 증빙자료](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EB%8F%99-%EC%A6%9D%EB%B9%99%EC%9E%90%EB%A3%8C)
+- [모니터링 환경 구축](https://github.com/woowacourse-teams/2023-emmsale/wiki/FirebaseAnalyitcs,-Crashlytics-%EB%93%B1-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 
 ### 인프라
 - [Github Actions 워크플로우 실행 후 슬랙 알람 연동](https://github.com/woowacourse-teams/2023-emmsale/wiki/Github-Actions-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%8B%A4%ED%96%89-%ED%9B%84-%EC%8A%AC%EB%9E%99-%EC%95%8C%EB%9E%8C-%EC%97%B0%EB%8F%99)
