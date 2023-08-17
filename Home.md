@@ -3,6 +3,7 @@
 - [킥 오프 미팅](https://github.com/woowacourse-teams/2023-emmsale/wiki/%ED%82%A5-%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 - [사용자 스토리](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC)
 - [팀 빌딩](https://github.com/woowacourse-teams/2023-emmsale/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9)
+- [인프라 구조](https://github.com/woowacourse-teams/2023-emmsale/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0)
 
 # ⚙️기술 문서
 
