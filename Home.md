@@ -21,7 +21,7 @@
 - [파이어베이스 연동 증빙자료](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%97%B0%EB%8F%99-%EC%A6%9D%EB%B9%99%EC%9E%90%EB%A3%8C)
 - [모니터링 환경 구축](https://github.com/woowacourse-teams/2023-emmsale/wiki/FirebaseAnalyitcs,-Crashlytics-%EB%93%B1-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 - [안드로이드 난독화](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%82%9C%EB%8F%85%ED%99%94)
-- [안드로이드 로그 설계](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%A1%9C%EA%B7%B8-%EC%84%A4%EA%B3%84)
+- [안드로이드 로깅 전략](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%A1%9C%EA%B9%85-%EC%A0%84%EB%9E%B5/)
 - [안드로이드 시멘틱 버저닝](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D)
 
 ## 인프라
