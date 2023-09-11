@@ -48,6 +48,7 @@ sealed class ApiResponse<out T : Any> {
 기존 코드를 마이그레이션 하는 방법을 소개합니다.
 
 1. Service interface 반환 타입 변경
+
 ```kotlin
 // Before
 interface ActivityService {
@@ -60,8 +61,10 @@ interface ActivityService {
     @GET("/activities")
     suspend fun getActivities(): ApiResponse<List<ActivitiesApiModel>>
 }
+```
 
 2. Repository 반환 타입 변경 및 handleApi {...} 함수 제거
+
 ```kotlin
 // Before
 override suspend fun getActivities(): ApiResult<List<Activity>> = withContext(dispatcher) {
@@ -77,11 +80,13 @@ override suspend fun getActivities(): ApiResponse<List<Activity>> = withContext(
         .getActivities()
         .map(List<ActivitiesApiModel>::toData)
 }
+```
 
-`handleApi에 lambda를 2개 넘겨줘서 가독성을 낮추는 문제 해결`
+handleApi에 lambda를 2개 넘겨줘서 가독성을 낮추는 문제 해결
 
 3. ViewModel의 분기 처리
-```koltin
+
+```kotlin
 // Before - 분기 처리 모호함
 private fun fetchActivities(): Job = viewModelScope.launch {
     when (val result = activityRepository.getActivities()) {
