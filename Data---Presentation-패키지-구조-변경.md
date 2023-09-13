@@ -148,7 +148,7 @@ interface EventService {
 - ui
   - main (1 depth)
     - eventList (2 depth)
-      - conference (3 depth)
+      - conference (3 depth) 😡
         - conferenceListActivity.kt
         - conferenceListViewModel.kt
       - conferenceFilter
@@ -165,7 +165,7 @@ interface EventService {
 - ui
   - main
   - eventList (1 depth)
-    - conference (2 depth)
+    - conference (2 depth) 👍
       - conferenceListActivity.kt
       - conferenceListViewModel.kt
     - competition
