@@ -1,6 +1,6 @@
 프로젝트 구조 변경에 대한 문서입니다.
 
-[UI / Data 패키지 구조 변경 논의](https://github.com/woowacourse-teams/2023-emmsale/discussions/534)를 기반하여 `부나`에 의해 작성되었습니다.
+[UI / Data 패키지 구조 변경 논의](https://github.com/woowacourse-teams/2023-emmsale/discussions/534)에 기반하여 `부나`에 의해 작성되었습니다.
 
 ## Data 패키지
 
