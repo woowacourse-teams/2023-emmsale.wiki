@@ -1,5 +1,7 @@
 # CallAdapter 마이그레이션
 
+CallAdapter 적용에 따라, 프로젝트 반영을 위해 `부나`에 의해 작성되었습니다.
+
 ## 4가지 응답 상태
 
 기존 handleApi { ... }를 CallAdapter로 마이그레이션 하였습니다.
