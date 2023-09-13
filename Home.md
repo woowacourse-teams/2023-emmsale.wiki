@@ -25,7 +25,7 @@
 - [안드로이드 시멘틱 버저닝](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D)
 - [안드로이드 기술 스택 정리](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EA%B8%B0%EC%8A%AC-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0-%EC%A0%95%EB%A6%AC)
 - [CallAdapter 마이그레이션](https://github.com/woowacourse-teams/2023-emmsale/wiki/CallAdapter-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
-- [UI/Data 패키지 구조 변경](https://github.com/woowacourse-teams/2023-emmsale/wiki/Data---Presentation-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD)
+- [UI / Data 패키지 구조 변경](https://github.com/woowacourse-teams/2023-emmsale/wiki/Data---Presentation-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD)
 
 ## 인프라
 - [Github Actions 워크플로우 실행 후 슬랙 알람 연동](https://github.com/woowacourse-teams/2023-emmsale/wiki/Github-Actions-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%8B%A4%ED%96%89-%ED%9B%84-%EC%8A%AC%EB%9E%99-%EC%95%8C%EB%9E%8C-%EC%97%B0%EB%8F%99)
