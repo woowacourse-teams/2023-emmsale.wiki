@@ -203,4 +203,6 @@ interface EventService {
 
 ex) `events 패키지` -> `eventList 패키지`
 
+<hr>
+
 이후 수정이 필요란 경우 Discussion 또는 Slack을 통해 의견을 남겨주세요 😀
