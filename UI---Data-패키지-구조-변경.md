@@ -205,6 +205,9 @@ interface EventService {
 
 ex) `events 패키지` -> `eventList 패키지`
 
+### 여러 화면을 담기만 하는 화면의 이름은 `xxxPageList`로 명명하도록 했습니다.
+- 더 나은 이름이 떠오르면 추후에 변경하겠습니다.
+
 <hr>
 
 이후 수정이 필요란 경우 Discussion 또는 Slack을 통해 의견을 남겨주세요 😀
