@@ -121,6 +121,7 @@ suspend fun deleteComment(
 
 e.g.EventServiceDetail.kt의 메서드를 EventService.kt로 통합
 ```kotlin
+// Before
 // EventServiceDetail.kt
 interface EventDetailService {
     @GET("/events/{eventId}")
@@ -129,6 +130,7 @@ interface EventDetailService {
     ): ApiResponse<EventDetailResponse>
 }
 
+// After (EventDetailService에 있던 메서드를 EventService로 이동)
 // EventService.kt
 interface EventService {
     @GET("/events/{eventId}")
