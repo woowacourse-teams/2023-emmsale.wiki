@@ -158,7 +158,7 @@ interface EventService {
 
 - 부모의 ViewModel을 공유하는 자식 화면만 `2 Depth`를 허용합니다.
   + ex) OnboardingActivity의 OnboardingJobFragment, OnboardingNameFragment, OnboardingClubFragment
-- 그 외에는 `1 Depth를 유지합니다.`
+- 그 외에는 `1 Depth`를 유지합니다.
 - 깊이가 깊어지면서 프로젝트를 파악하기 어려운 문제를 해결하였습니다.
 
 ```kotlin
