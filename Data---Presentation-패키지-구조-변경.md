@@ -6,7 +6,8 @@
 
 **이후 API 통신 구현시 참고해주세요!**
 
-- 도메인형 구조에서 계층형 구조로 변경하였습니다.
+### 도메인형 구조에서 계층형 구조로 변경하였습니다.
+
 - 깊이가 깊어지고 프로젝트 규모가 커지면서 통일성이 없어지는 문제를 해결하였습니다.
 
 ```kotlin
@@ -46,7 +47,9 @@
     - local
 ```
 
-- Request/Response API 클래스 끝에 Body suffix를 제거하였습니다.
+<br>
+
+### Request/Response API 클래스 끝에 Body suffix를 제거하였습니다.
 
 ```kotlin
 // Before
@@ -56,7 +59,9 @@ class FooCreateRequestBody(...)
 class FooCreateRequest(...)
 ```
 
-- 관련된 Request/Response끼리 한 파일에서 관리하도록 변경하였습니다.
+<br>
+
+### 관련된 Request/Response끼리 한 파일에서 관리하도록 변경하였습니다.
 
 ```kotlin
 // Before
@@ -71,14 +76,18 @@ FooRequest.kt
 - data class FooUpdateRequest(...) // in FooRequest.kt
 ```
 
-- **CRUD**에 따라 Request 클래스에 이름을 붙이도록 통일하였습니다.
+<br>
+
+### **CRUD**에 따라 Request 클래스에 이름을 붙이도록 통일하였습니다.
 
   + `CREATE` : XxxCreateRequest
   + `READ` : XxxGetRequest
   + `UPDATE` : XxxUpdateRequest
   + `DELETE` : XxxDeleteRequest
 
-- 통일성을 위해 호스트 뒤에 이어지는 경로에 `/`로 시작하도록 변경하였습니다.
+<br>
+
+### 통일성을 위해 호스트 뒤에 이어지는 경로가 `/`로 시작하도록 변경하였습니다.
 
 ```kotlin
 // Before
@@ -92,7 +101,7 @@ suspend fun reportComment(...)
 
 <br>
 
-- 가독성을 높이기 위해 요청에 필요한 파라미터를 한 줄에 표현하지 않고, 한 줄씩 띄도록 변경하였습니다.
+### 가독성을 높이기 위해 요청에 필요한 파라미터를 한 줄에 표현하지 않고, 한 줄씩 띄도록 변경하였습니다.
 
 ```kotlin
 // Before
@@ -106,7 +115,9 @@ suspend fun deleteComment(
 ): Response<Unit>
 ```
 
-- 분업을 하면서 발생한 여러개의 중복 `Service`, `Repository`를 하나로 통합하였습니다.
+<br>
+
+### 분업을 하면서 발생한 여러개의 중복 `Service`, `Repository`를 하나로 통합하였습니다.
 
 e.g.EventServiceDetail.kt의 메서드를 EventService.kt로 통합
 ```kotlin
@@ -138,9 +149,15 @@ interface EventService {
 }
 ```
 
+<br>
+<br>
+
 ## Presentation 패키지
 
-- 깊은 Depth를 피하고자 최대 `2 Detph`까지 허용하는 구조로 변경하였습니다. ex) Activity 내의 Fragments
+### 깊은 Depth를 피하고자 최대 `2 Detph`까지 허용하는 구조로 변경하였습니다.
+
+- 부모의 ViewModel을 사용하는 Activity 내의 Fragments는 2Depth를 허용합니다.
+  + ex) OnboardingActivity의 OnboardingJobFragment, OnboardingNameFragment, OnboardingClubFragment
 - 깊이가 깊어지면서 프로젝트를 파악하기 어려운 문제를 해결하였습니다.
 
 ```kotlin
@@ -164,6 +181,8 @@ interface EventService {
 // After
 - ui
   - main
+    - eventList
+    - 
   - eventList (1 depth)
     - conference (2 depth) 👍
       - conferenceListActivity.kt
@@ -176,7 +195,12 @@ interface EventService {
   - competitionFilter
 ```
 
-- 목록을 보여주는 화면은 `s(영어의 복수형)` 대신에 `List`를 붙여 명명하도록 변경하였습니다.
+<br>
+<br>
+
+### 목록을 보여주는 화면은 `s(영어의 복수형)` 대신에 `List`를 붙여 명명하도록 변경하였습니다.
 - 패키지 글자 크기가 작아 s까지 자세히 보지 않고도 파악할 수 있습니다.
 
 ex) `events 패키지` -> `eventList 패키지`
+
+이후 수정이 필요란 경우 Discussion 또는 Slack을 통해 의견을 남겨주세요 😀
