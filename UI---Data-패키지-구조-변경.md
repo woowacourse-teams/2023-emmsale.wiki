@@ -156,24 +156,25 @@ interface EventService {
 
 ### 깊은 Depth를 피하고자 최대 `2 Detph`까지 허용하는 구조로 변경하였습니다.
 
-- 부모의 ViewModel을 사용하는 Activity 내의 Fragments는 2Depth를 허용합니다.
+- 부모의 ViewModel을 공유하는 자식 화면만 `2 Depth`를 허용합니다.
   + ex) OnboardingActivity의 OnboardingJobFragment, OnboardingNameFragment, OnboardingClubFragment
+- 그 외에는 `1 Depth를 유지합니다.`
 - 깊이가 깊어지면서 프로젝트를 파악하기 어려운 문제를 해결하였습니다.
 
 ```kotlin
 // Before : 관련 있는 화면을 패키지 안에 중첩해서 추가하다보니, 원하는 화면 클래스를 찾기 어려운 문제 발생!
 - ui
   - main (1 depth)
-    - eventList (2 depth)
-      - conference (3 depth) 😡
+    + eventList (2 depth)
+      * conference (3 depth) 😡
         - conferenceListActivity.kt
         - conferenceListViewModel.kt
-      - conferenceFilter
+      * conferenceFilter
         - conferenceFilterActivity.kt
         - conferenceFilterViewModel.kt
-      - competition
+      * competition
         - ...
-      - competitionFilter
+      * competitionFilter
         - ...
       ...
     - 
@@ -181,18 +182,17 @@ interface EventService {
 // After
 - ui
   - main
-    - eventList
-    - 
-  - eventList (1 depth)
-    - conference (2 depth) 👍
-      - conferenceListActivity.kt
-      - conferenceListViewModel.kt
-    - competition
-    - scrap
+  - profile
+  - eventList
+  - setting
   - conferenceFilter
-    - conferenceFilterActivity.kt
-    - conferenceFilterViewModel.kt
-  - competitionFilter
+  - onboarding (1 depth)
+    + OnboardingActivity.kt
+    + OnboardingViewModel.kt
+    + NameOnboarding (2 depth) 👍 // OnboardingActivity와 ViewModel 공유
+    + JobOnboarding (2 depth) 👍 // OnboardingActivity와 ViewModel 공유
+    + ActivityOnboarding (2 depth) 👍 // OnboardingActivity와 ViewModel 공유
+  ...
 ```
 
 <br>
