@@ -15,6 +15,9 @@
 - [ERD](https://github.com/woowacourse-teams/2023-emmsale/wiki/ERD-%EC%84%A4%EA%B3%84)
 - [Logback](https://amaran-th.github.io/Spring/[Spring]%20Logback%EC%9C%BC%EB%A1%9C%20%EB%A1%9C%EA%B9%85(Logging)%ED%95%98%EA%B8%B0/)
 - [[백엔드 CI CD 파이프라인]]
+- [무중단 배포 셋팅하기](https://github.com/woowacourse-teams/2023-emmsale/wiki/%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC-%EC%85%8B%ED%8C%85%ED%95%98%EA%B8%B0)
+
+
 ## Android
 - [(협업)Firebase 연동해서 알람 구현하기](https://www.notion.so/FCM-30ba5252017a410a85d1ce0eb2288ce6?pvs=4)
 - [(협업)GitHub 소셜 로그인 적용하기](https://www.notion.so/OAuth-1fcbded442ba4500b8f8b2fb693d8a66?pvs=4)
